@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Anandayush-007
+- 👋 Hi, I’m Anand kumar upadhyay
 - 👀 I’m interested in learning new things.
-- 🌱 I’m currently learning c programming.
+- 🌱 I've completed c , Python , Java programming .
 - 💞️ I’m looking to collaborate with Amazon,Nvidia,IBM, Microsoft etc
 - 📫 How to reach me anandkumarupadhyay31@gmail.com 
 - 😄 Pronouns:He/Him
